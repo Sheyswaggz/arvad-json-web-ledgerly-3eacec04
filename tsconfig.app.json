@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "emitDeclarationOnly": true,
+    "outDir": ".tsbuild/app",
+    "tsBuildInfoFile": ".tsbuild/app.tsbuildinfo",
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": true,
+    "resolveJsonModule": true,
+    "types": ["node", "vite/client"],
+    "paths": {
+      "@app/ds": ["./packages/ds/src/index.ts"],
+      "@app/ds/icons": ["./packages/ds/src/icons/index.ts"],
+      "@app/ds/social": ["./packages/ds/src/icons/social.ts"],
+      "@app/kit/*": ["./src/kit/*"]
+    }
+  },
+  "references": [{ "path": "./tsconfig.ds.json" }],
+  "include": ["src", "src/**/*.json", "seed", "vite.config.ts", "vite.server.config.ts"]
+}

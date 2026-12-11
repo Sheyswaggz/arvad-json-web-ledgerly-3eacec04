@@ -1,0 +1,21 @@
+/* The demo mail. Tokens only. */
+
+/* An email as sent: the reading pane's width, tall enough for a short email; a longer one scrolls inside its frame. */
+.shell-mail-frame {
+  display: block;
+  inline-size: 100%;
+  block-size: var(--ds-size-overlay-sm);
+  border: var(--ds-size-border-thin) solid var(--ds-color-border-subtle);
+  border-radius: var(--ds-corner-card);
+}
+
+/* A message's text keeps its own line breaks; a long link wraps rather than widening the pane. */
+.shell-mail-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* An endpoint or a phone number wraps anywhere for the same reason. */
+.shell-mail-address {
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,65 @@
+/* The tinted glyph tile: an avatar-sized square on a categorical container tone. Tokens only. */
+.shell-glyph-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  inline-size: var(--ds-size-avatar-md);
+  block-size: var(--ds-size-avatar-md);
+  /* A rounded square, never the circle of a person's avatar, at every size. */
+  border-radius: min(var(--ds-corner-image), 25%);
+}
+
+.shell-glyph-tile[data-size="sm"] {
+  inline-size: var(--ds-size-avatar-sm);
+  block-size: var(--ds-size-avatar-sm);
+}
+
+.shell-glyph-tile[data-size="lg"] {
+  inline-size: var(--ds-size-avatar-lg);
+  block-size: var(--ds-size-avatar-lg);
+}
+
+.shell-glyph-initial {
+  font-family: var(--ds-type-label-lg-family);
+  font-size: var(--ds-type-label-lg-size);
+  line-height: 1;
+  font-weight: var(--ds-type-label-lg-weight);
+}
+
+.shell-glyph-tile[data-tone="primary"] {
+  background-color: var(--ds-color-primary-container);
+  color: var(--ds-color-primary-on-container);
+}
+
+.shell-glyph-tile[data-tone="secondary"] {
+  background-color: var(--ds-color-secondary-container);
+  color: var(--ds-color-secondary-on-container);
+}
+
+.shell-glyph-tile[data-tone="tertiary"] {
+  background-color: var(--ds-color-tertiary-container);
+  color: var(--ds-color-tertiary-on-container);
+}
+
+.shell-glyph-tile[data-tone="info"] {
+  background-color: var(--ds-color-info-container);
+  color: var(--ds-color-info-on-container);
+}
+
+.shell-glyph-tile[data-tone="success"] {
+  background-color: var(--ds-color-success-container);
+  color: var(--ds-color-success-on-container);
+}
+
+.shell-glyph-tile[data-tone="warning"] {
+  background-color: var(--ds-color-warning-container);
+  color: var(--ds-color-warning-on-container);
+}
+
+.shell-glyph-tile[data-tone="neutral"] {
+  background-color: var(--ds-color-neutral-container);
+  color: var(--ds-color-neutral-on-container);
+}

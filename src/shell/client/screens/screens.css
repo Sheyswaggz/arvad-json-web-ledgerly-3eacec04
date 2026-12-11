@@ -1,0 +1,156 @@
+/* Custom screens: templates, regions, section frames and values. Tokens only. */
+
+.screen-template,
+.screen-region,
+.screen-section {
+  display: grid;
+  min-inline-size: 0;
+}
+
+.screen-template {
+  gap: var(--ds-space-stack-xl);
+}
+
+.screen-template[data-template="feed"] {
+  max-inline-size: var(--ds-layout-max-width-content);
+}
+
+.screen-region {
+  gap: var(--ds-space-stack-xl);
+  align-content: start;
+}
+
+/* A section that draws nothing leaves no gap, and a region where none draws anything is not drawn. */
+.screen-slot:empty,
+.screen-region:not(:has(> .screen-slot:not(:empty))) {
+  display: none;
+}
+
+.screen-slot {
+  min-inline-size: 0;
+}
+
+.screen-section {
+  gap: var(--ds-space-stack-md);
+}
+
+/*
+ * The overview's main column and side panel: side by side where both fit (the main column at the small overlay width
+ * and the panel at the drawer's, from about 1280 px of frame), the panel under the main column otherwise. Beside the main
+ * column the panel keeps its width; alone on its line it fills it.
+ */
+.screen-columns {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: var(--ds-space-stack-xl) var(--ds-space-gutter);
+}
+
+.screen-columns > .screen-region[data-region="main"] {
+  flex: 999 1 var(--ds-size-overlay-sm);
+}
+
+.screen-columns > .screen-region[data-region="side"] {
+  flex: 1 1 var(--ds-size-drawer);
+}
+
+/* A value: its avatar or pill and text on one line; figures in tabular numbers so columns of them align. */
+.screen-value {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ds-space-inline-xs);
+  min-inline-size: 0;
+  vertical-align: middle;
+}
+
+.screen-value[data-figure] {
+  font-variant-numeric: tabular-nums;
+}
+
+.screen-cover {
+  display: block;
+  min-inline-size: 0;
+}
+
+.screen-cover:has(.shell-glyph-tile) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  background-color: var(--ds-color-surface-container-low);
+  border-radius: var(--ds-corner-image);
+}
+
+.screen-cover[data-ratio="square"]:has(.shell-glyph-tile) {
+  aspect-ratio: 1;
+}
+
+.screen-cover[data-ratio="landscape"]:has(.shell-glyph-tile) {
+  aspect-ratio: 4 / 3;
+}
+
+/* Loading layouts: a row's leading mark beside its two lines; a chart's and a calendar's drawing area. */
+.screen-skeleton-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--ds-space-inline-md);
+}
+
+.screen-skeleton-chart:not([data-shown]) {
+  visibility: hidden;
+}
+
+.screen-skeleton-calendar {
+  block-size: var(--ds-size-overlay-md);
+}
+
+/* A hero's action while its code loads: one control's place under its text. */
+.screen-skeleton-action {
+  display: block;
+  inline-size: calc(4 * var(--ds-size-control-md));
+  block-size: var(--ds-size-control-md);
+  margin-block-start: var(--ds-space-stack-sm);
+}
+
+/* A card's cover while it loads: the place a 16:9 cover or its glyph tile takes. */
+.screen-skeleton-cover {
+  display: block;
+  aspect-ratio: 16 / 9;
+}
+
+/* A split view while it loads: the list column at the design system's split-view width beside the empty pane, from
+   its 600 px breakpoint; the list alone below it, as a phone shows one pane. */
+.screen-skeleton-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.screen-skeleton-split-pane {
+  display: none;
+}
+
+@media (min-width: 600px) {
+  .screen-skeleton-split {
+    grid-template-columns: min(22rem, 40%) minmax(0, 1fr);
+  }
+
+  .screen-skeleton-split > :first-child {
+    padding-inline-end: var(--ds-space-inline-md);
+    border-inline-end: var(--ds-size-border-thin) solid var(--ds-color-border-subtle);
+  }
+
+  .screen-skeleton-split-pane {
+    display: block;
+  }
+}
+
+/* The screen's body while its sections' code loads: a screen's height, so nothing after it shows and then moves. */
+.screen-code-pending {
+  min-block-size: 100dvh;
+}
+
+/* A designed empty state held unseen in its place while its section loads. */
+.screen-held {
+  visibility: hidden;
+}

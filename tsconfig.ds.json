@@ -1,0 +1,11 @@
+{
+  "extends": "./packages/ds/tsconfig.json",
+  "compilerOptions": {
+    "composite": true,
+    "emitDeclarationOnly": true,
+    "rootDir": "packages/ds/src",
+    "outDir": ".tsbuild/ds",
+    "tsBuildInfoFile": ".tsbuild/ds.tsbuildinfo"
+  },
+  "include": ["packages/ds/src"]
+}

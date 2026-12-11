@@ -1,0 +1,39 @@
+/* Key caps: the command palette's hint key, as inline marks. Tokens only. */
+.shell-key-chord,
+.shell-key-group {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ds-space-inline-xs);
+  flex-shrink: 0;
+}
+
+.shell-key-group {
+  font: inherit;
+}
+
+.shell-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding-inline: var(--ds-space-inset-xs);
+  border-width: var(--ds-size-border-thin);
+  border-style: solid;
+  border-color: var(--ds-color-border-subtle);
+  border-radius: var(--ds-corner-control);
+  background-color: var(--ds-color-surface-container-low);
+  color: var(--ds-color-text-secondary);
+  font-family: var(--ds-type-label-sm-family);
+  font-size: var(--ds-type-label-sm-size);
+  line-height: var(--ds-type-label-sm-line);
+  font-weight: var(--ds-type-label-sm-weight);
+  letter-spacing: var(--ds-type-label-sm-tracking);
+}
+
+.shell-key-then {
+  color: var(--ds-color-text-secondary);
+  font-family: var(--ds-type-caption-family);
+  font-size: var(--ds-type-caption-size);
+  line-height: var(--ds-type-caption-line);
+  font-weight: var(--ds-type-caption-weight);
+}

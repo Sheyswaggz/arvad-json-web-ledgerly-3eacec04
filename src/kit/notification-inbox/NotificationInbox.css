@@ -1,0 +1,133 @@
+.kit-inbox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-stack-lg);
+  min-inline-size: 0;
+  outline: none;
+}
+
+.kit-inbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-stack-sm);
+}
+
+.kit-inbox-group-header {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-inline-sm);
+  min-block-size: var(--ds-size-control-sm);
+}
+
+.kit-inbox-group-action {
+  margin-inline-start: auto;
+}
+
+.kit-inbox-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: var(--ds-size-border-thin) solid var(--ds-color-border-subtle);
+  border-radius: var(--ds-corner-card);
+  background-color: var(--ds-color-surface-base);
+}
+
+.kit-inbox-row {
+  position: relative;
+  display: grid;
+  grid-template-columns:
+    var(--ds-space-inset-sm) var(--ds-size-avatar-md)
+    minmax(0, 1fr) auto;
+  align-items: start;
+  column-gap: var(--ds-space-inline-md);
+  padding: var(--ds-space-inset-md);
+  transition-property: background-color;
+  transition-duration: var(--ds-motion-hover-duration);
+  transition-timing-function: var(--ds-motion-hover-easing);
+}
+
+.kit-inbox-row + .kit-inbox-row {
+  border-block-start: var(--ds-size-border-thin) solid var(--ds-color-border-subtle);
+}
+
+.kit-inbox-row:first-child {
+  border-start-start-radius: inherit;
+  border-start-end-radius: inherit;
+}
+
+.kit-inbox-row:last-child {
+  border-end-start-radius: inherit;
+  border-end-end-radius: inherit;
+}
+
+.kit-inbox-row[data-linked]:hover {
+  background-color: var(--ds-layer-surface-base--text-primary--hovered);
+}
+
+.kit-inbox-marker {
+  display: flex;
+  align-items: center;
+  block-size: var(--ds-size-avatar-md);
+}
+
+.kit-inbox-glyph {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: var(--ds-size-avatar-md);
+  block-size: var(--ds-size-avatar-md);
+  border-radius: var(--ds-corner-full);
+  background-color: var(--ds-color-neutral-container);
+  color: var(--ds-color-neutral-on-container);
+  --ds-icon-size: var(--ds-size-icon-sm);
+}
+
+.kit-inbox-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-stack-xs);
+  min-inline-size: 0;
+  padding-block-start: var(--ds-space-stack-xs);
+}
+
+.kit-inbox-message {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* The link stays text-coloured and stretches over the row, so the whole row opens the record. */
+.kit-inbox-link {
+  position: static;
+  color: inherit;
+  text-decoration-line: none;
+}
+
+.kit-inbox-link[data-hovered] {
+  text-decoration-line: underline;
+}
+
+.kit-inbox-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  min-inline-size: 0;
+  min-block-size: 0;
+  transform: none;
+}
+
+/* Above the stretched link: the button stays pressable and the time keeps its hover title. */
+.kit-inbox-action,
+.kit-inbox-time {
+  position: relative;
+  z-index: 1;
+}
+
+.kit-inbox-skeleton-heading {
+  flex-grow: 0;
+  inline-size: calc(var(--ds-size-avatar-xl) * 2);
+}
+
+.kit-inbox-skeleton-avatar {
+  inline-size: var(--ds-size-avatar-md);
+  block-size: var(--ds-size-avatar-md);
+}

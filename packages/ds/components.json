@@ -1,0 +1,3365 @@
+[
+  {
+    "id": "accordion",
+    "kind": "components",
+    "meaning": "A stack of sections where each shows and hides its content under a heading",
+    "status": "stable",
+    "props": {
+      "appearance": {
+        "options": [
+          {
+            "id": "divided",
+            "meaning": "sections separated by hairlines (FAQs, settings)"
+          },
+          {
+            "id": "contained",
+            "meaning": "each section in its own bordered box (syllabi, checkout steps)"
+          }
+        ],
+        "default": "divided"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "action-bar",
+    "kind": "compositions",
+    "meaning": "A sticky bottom region with the page's main actions and a price or count summary",
+    "status": "stable",
+    "props": {
+      "style": {
+        "options": [
+          {
+            "id": "solid",
+            "meaning": "a solid bar across the bottom"
+          },
+          {
+            "id": "floating",
+            "meaning": "a floating card above the page"
+          },
+          {
+            "id": "inline",
+            "meaning": "inline at the end of the content"
+          }
+        ],
+        "default": "solid"
+      },
+      "lead": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "actions only"
+          },
+          {
+            "id": "price",
+            "meaning": "a price summary beside the actions"
+          },
+          {
+            "id": "count",
+            "meaning": "a selection count beside the actions"
+          }
+        ],
+        "default": "none"
+      },
+      "hide-from": {
+        "options": [
+          {
+            "id": "never",
+            "meaning": "shown at every width"
+          },
+          {
+            "id": "expanded",
+            "meaning": "hidden from the expanded breakpoint up, where a side panel holds the actions"
+          }
+        ],
+        "default": "never"
+      },
+      "arrange": {
+        "options": [
+          {
+            "id": "end",
+            "meaning": "the actions at the bar's end"
+          },
+          {
+            "id": "fill",
+            "meaning": "one group of controls across the bar, from the page margin to the content edge (a media player on a phone)"
+          }
+        ],
+        "default": "end"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "app-shell",
+    "kind": "compositions",
+    "meaning": "The page frame: skip link, header, navigation by breakpoint, main content, action bar and footer",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "auth",
+    "kind": "templates",
+    "meaning": "Sign in, sign up, magic link, one-time code and password reset in one centred card",
+    "status": "stable",
+    "props": {
+      "frame": {
+        "options": [
+          {
+            "id": "embedded",
+            "meaning": "inside an app shell's content area, from its top"
+          },
+          {
+            "id": "page",
+            "meaning": "a page of its own: the card centred in the viewport"
+          }
+        ],
+        "default": "embedded"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "avatar",
+    "kind": "components",
+    "meaning": "A person's or organisation's picture, or their initials when there is none",
+    "status": "stable",
+    "props": {
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "dense lists and avatar groups in tables"
+          },
+          {
+            "id": "md",
+            "meaning": "the default: comments and list rows"
+          },
+          {
+            "id": "lg",
+            "meaning": "profile cards"
+          },
+          {
+            "id": "xl",
+            "meaning": "profile headers"
+          }
+        ],
+        "default": "md"
+      },
+      "shape": {
+        "options": [
+          {
+            "id": "circle",
+            "meaning": "circular, for people"
+          }
+        ],
+        "default": "circle"
+      },
+      "placeholder": {
+        "options": [
+          {
+            "id": "pulse",
+            "meaning": "a pending avatar pulses"
+          }
+        ],
+        "default": "pulse"
+      },
+      "tone": {
+        "options": [
+          {
+            "id": "primary",
+            "meaning": "categorical tone 1"
+          },
+          {
+            "id": "secondary",
+            "meaning": "categorical tone 2"
+          },
+          {
+            "id": "tertiary",
+            "meaning": "categorical tone 3"
+          },
+          {
+            "id": "info",
+            "meaning": "categorical tone 4"
+          },
+          {
+            "id": "success",
+            "meaning": "categorical tone 5"
+          },
+          {
+            "id": "warning",
+            "meaning": "categorical tone 6"
+          },
+          {
+            "id": "neutral",
+            "meaning": "categorical tone 7, and organisations"
+          }
+        ],
+        "default": "primary"
+      },
+      "badgeTone": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "no badge"
+          },
+          {
+            "id": "neutral",
+            "meaning": "a badge in the neutral fill"
+          },
+          {
+            "id": "primary",
+            "meaning": "a badge in the primary fill (an action, the person's own)"
+          },
+          {
+            "id": "info",
+            "meaning": "a badge in the info fill"
+          },
+          {
+            "id": "success",
+            "meaning": "a badge in the success fill (done, online)"
+          },
+          {
+            "id": "warning",
+            "meaning": "a badge in the warning fill (attention)"
+          },
+          {
+            "id": "danger",
+            "meaning": "a badge in the danger fill (failed, removed)"
+          }
+        ],
+        "default": "none"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "avatar-group",
+    "kind": "components",
+    "meaning": "A row of overlapping avatars with a count of the rest",
+    "status": "stable",
+    "props": {
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "table cells and dense rows"
+          },
+          {
+            "id": "md",
+            "meaning": "the default"
+          },
+          {
+            "id": "lg",
+            "meaning": "team and cohort headers"
+          }
+        ],
+        "default": "md"
+      },
+      "shape": {
+        "options": [
+          {
+            "id": "circle",
+            "meaning": "circular avatars"
+          }
+        ],
+        "default": "circle"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "badge",
+    "kind": "components",
+    "meaning": "A count, a short status label or a dot that annotates another element",
+    "status": "stable",
+    "props": {
+      "kind": {
+        "options": [
+          {
+            "id": "count",
+            "meaning": "a number: unread messages, items in a cart"
+          },
+          {
+            "id": "label",
+            "meaning": "a one- or two-word status: New, Beta, Sale"
+          },
+          {
+            "id": "dot",
+            "meaning": "presence of something new, without a number"
+          }
+        ],
+        "default": "count"
+      },
+      "tone": {
+        "options": [
+          {
+            "id": "neutral",
+            "meaning": "counts with no urgency"
+          },
+          {
+            "id": "primary",
+            "meaning": "the brand colour: new content"
+          },
+          {
+            "id": "danger",
+            "meaning": "urgent counts and errors"
+          },
+          {
+            "id": "success",
+            "meaning": "complete, available, online"
+          },
+          {
+            "id": "warning",
+            "meaning": "needs attention soon"
+          },
+          {
+            "id": "info",
+            "meaning": "neutral notices"
+          }
+        ],
+        "default": "danger"
+      },
+      "emphasis": {
+        "options": [
+          {
+            "id": "filled",
+            "meaning": "a strong fill, for badges on icons and avatars"
+          },
+          {
+            "id": "tonal",
+            "meaning": "a tinted container, for badges beside text"
+          }
+        ],
+        "default": "filled"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "banner",
+    "kind": "components",
+    "meaning": "A page-level message about the whole product or account, shown under the header",
+    "status": "stable",
+    "props": {
+      "tone": {
+        "options": [
+          {
+            "id": "info",
+            "meaning": "news that affects the whole product, such as scheduled maintenance"
+          },
+          {
+            "id": "success",
+            "meaning": "an account-wide change finished, such as a plan upgrade"
+          },
+          {
+            "id": "warning",
+            "meaning": "an account problem coming soon, such as a trial ending"
+          },
+          {
+            "id": "danger",
+            "meaning": "an account problem now, such as a failed payment or an outage"
+          },
+          {
+            "id": "brand",
+            "meaning": "an announcement or offer in the brand colour"
+          }
+        ],
+        "default": "info"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "board",
+    "kind": "components",
+    "meaning": "Work items in lanes (stages, people, days) that people move from lane to lane",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "box",
+    "kind": "components",
+    "meaning": "A neutral container: padding, an optional border and corner, in the colours around it",
+    "status": "stable",
+    "props": {
+      "padding": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "no padding"
+          },
+          {
+            "id": "sm",
+            "meaning": "small padding"
+          },
+          {
+            "id": "md",
+            "meaning": "medium padding"
+          },
+          {
+            "id": "lg",
+            "meaning": "large padding"
+          },
+          {
+            "id": "xl",
+            "meaning": "extra-large padding"
+          }
+        ],
+        "default": "none"
+      },
+      "border": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "no border"
+          },
+          {
+            "id": "subtle",
+            "meaning": "a hairline in the quiet border colour"
+          },
+          {
+            "id": "strong",
+            "meaning": "a hairline in the default border colour"
+          }
+        ],
+        "default": "none"
+      },
+      "corner": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "square corners"
+          },
+          {
+            "id": "control",
+            "meaning": "a control's corner radius"
+          },
+          {
+            "id": "card",
+            "meaning": "a card's corner radius"
+          }
+        ],
+        "default": "none"
+      },
+      "background": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "the colours around it"
+          },
+          {
+            "id": "raised",
+            "meaning": "the raised surface colour"
+          }
+        ],
+        "default": "none"
+      }
+    },
+    "accepts": {
+      "children": [
+        "heading",
+        "text",
+        "stat",
+        "badge",
+        "button",
+        "link",
+        "image",
+        "divider",
+        "card",
+        "grid",
+        "stack"
+      ]
+    }
+  },
+  {
+    "id": "breadcrumbs",
+    "kind": "components",
+    "meaning": "Shows where the current page sits in the site hierarchy, with links to each level",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "button",
+    "kind": "components",
+    "meaning": "Starts an action; the label says what happens",
+    "status": "stable",
+    "props": {
+      "emphasis": {
+        "options": [
+          {
+            "id": "filled",
+            "meaning": "the main action on a surface; one per view"
+          },
+          {
+            "id": "outlined",
+            "meaning": "a secondary action with a visible boundary"
+          },
+          {
+            "id": "text",
+            "meaning": "a tertiary or inline action"
+          },
+          {
+            "id": "danger",
+            "meaning": "a destructive action"
+          }
+        ],
+        "default": "filled"
+      },
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "dense toolbars and tables"
+          },
+          {
+            "id": "md",
+            "meaning": "the default"
+          },
+          {
+            "id": "lg",
+            "meaning": "hero and marketing calls to action"
+          }
+        ],
+        "default": "md"
+      },
+      "case": {
+        "options": [
+          {
+            "id": "sentence",
+            "meaning": "labels as written"
+          }
+        ],
+        "default": "sentence"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "button-group",
+    "kind": "components",
+    "meaning": "Lays out related actions together: a form's Cancel and Save, a card's actions",
+    "status": "stable",
+    "props": {
+      "orientation": {
+        "options": [
+          {
+            "id": "horizontal",
+            "meaning": "buttons in a row that wraps"
+          },
+          {
+            "id": "vertical",
+            "meaning": "full-width buttons in a column"
+          }
+        ],
+        "default": "horizontal"
+      },
+      "align": {
+        "options": [
+          {
+            "id": "start",
+            "meaning": "aligned to the start: inline actions"
+          },
+          {
+            "id": "end",
+            "meaning": "aligned to the end: dialog and form footers"
+          },
+          {
+            "id": "between",
+            "meaning": "the first action at the start, the rest at the end"
+          }
+        ],
+        "default": "start"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "calendar",
+    "kind": "components",
+    "meaning": "Shows a month and picks a date: a session date, an exam slot, a delivery day",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "card",
+    "kind": "components",
+    "meaning": "A summary of one item (a course, a product, an article) that can link to its page",
+    "status": "stable",
+    "props": {
+      "appearance": {
+        "options": [
+          {
+            "id": "outlined",
+            "meaning": "a hairline border on the surface"
+          }
+        ],
+        "default": "outlined"
+      },
+      "layout": {
+        "options": [
+          {
+            "id": "stacked",
+            "meaning": "media above the text"
+          },
+          {
+            "id": "split",
+            "meaning": "media beside the text, for wide list rows"
+          }
+        ],
+        "default": "stacked"
+      }
+    },
+    "accepts": {
+      "children": [
+        "text",
+        "stat",
+        "badge",
+        "link",
+        "stack"
+      ],
+      "footer": [
+        "button",
+        "link"
+      ],
+      "media": [
+        "image"
+      ]
+    }
+  },
+  {
+    "id": "carousel",
+    "kind": "components",
+    "meaning": "A set of slides shown one at a time, moved with Previous and Next",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "chart",
+    "kind": "components",
+    "meaning": "A few numbers drawn as bars, lines or a donut, with the same numbers in a table",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "checkbox",
+    "kind": "components",
+    "meaning": "Turns one option on or off, alone or as one of several independent choices",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "checkbox-group",
+    "kind": "components",
+    "meaning": "Picks any number of options from a short list: topics to follow, days of the week",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "code-field",
+    "kind": "components",
+    "meaning": "Takes a short one-time code, such as the 6-digit code from a verification email",
+    "status": "stable",
+    "props": {
+      "appearance": {
+        "options": [
+          {
+            "id": "outlined",
+            "meaning": "bordered cells"
+          }
+        ],
+        "default": "outlined"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "combo-box",
+    "kind": "components",
+    "meaning": "Picks one option from a long list by typing to filter it: university, skill, city",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "command-palette",
+    "kind": "components",
+    "meaning": "A modal search over pages and actions, opened from the keyboard",
+    "status": "beta",
+    "props": {
+      "frame": {
+        "options": [
+          {
+            "id": "overlay",
+            "meaning": "in a modal layer over the page, fixed to the viewport"
+          },
+          {
+            "id": "inline",
+            "meaning": "in the page flow with its scrim, for documentation previews"
+          }
+        ],
+        "default": "overlay"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "container",
+    "kind": "components",
+    "meaning": "Holds page content inside the page margins",
+    "status": "stable",
+    "props": {
+      "width": {
+        "options": [
+          {
+            "id": "content",
+            "meaning": "the reading width: articles, forms, course text"
+          },
+          {
+            "id": "app",
+            "meaning": "the app width: dashboards, catalogues, page headers"
+          },
+          {
+            "id": "full",
+            "meaning": "no maximum: full-bleed bands"
+          }
+        ],
+        "default": "app"
+      },
+      "margin": {
+        "options": [
+          {
+            "id": "page",
+            "meaning": "side margins that step up from compact to wide viewports"
+          },
+          {
+            "id": "none",
+            "meaning": "no side margins (full-bleed media)"
+          }
+        ],
+        "default": "page"
+      },
+      "spacing": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "no vertical padding"
+          },
+          {
+            "id": "inset",
+            "meaning": "a slim strip's padding: a notice band under the header, its words on the page margins"
+          },
+          {
+            "id": "section",
+            "meaning": "the minimum section padding above and below"
+          }
+        ],
+        "default": "none"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "context-menu",
+    "kind": "components",
+    "meaning": "The actions for an element, opened by right-click, long-press, Shift+F10 or the Menu key",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "conversation",
+    "kind": "components",
+    "meaning": "A thread of messages between people, oldest first, with the place to write a reply",
+    "status": "stable",
+    "props": {
+      "avatarShape": {
+        "options": [
+          {
+            "id": "circle",
+            "meaning": "loading messages show a round avatar"
+          }
+        ],
+        "default": "circle"
+      },
+      "mark": {
+        "options": [
+          {
+            "id": "day",
+            "meaning": "where one day's messages start"
+          },
+          {
+            "id": "unread",
+            "meaning": "where the messages the person has not read start"
+          }
+        ],
+        "default": "day"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "dashboard",
+    "kind": "templates",
+    "meaning": "A signed-in home: page header with actions, key figures, a card grid and recent activity",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "date-picker",
+    "kind": "components",
+    "meaning": "Takes a date by typing it or picking it from a calendar: a start date, a deadline",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "date-range-picker",
+    "kind": "components",
+    "meaning": "Takes a start and an end date by typing them or picking them from a calendar: a stay, a report period",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "detail",
+    "kind": "templates",
+    "meaning": "One item in depth: breadcrumbs, media, body sections, a side panel and a sticky action bar on phones",
+    "status": "stable",
+    "props": {
+      "bar": {
+        "options": [
+          {
+            "id": "shown",
+            "meaning": "the page shows the sticky action bar below the expanded breakpoint, so the panel's action is hidden there"
+          },
+          {
+            "id": "none",
+            "meaning": "no action bar; the panel's action shows at every width"
+          }
+        ],
+        "default": "none"
+      },
+      "titleLength": {
+        "options": [
+          {
+            "id": "regular",
+            "meaning": "the title in headline.lg at every width"
+          },
+          {
+            "id": "long",
+            "meaning": "a title over LONG_TITLE characters: title.lg below the expanded breakpoint, so it takes fewer lines on phones and tablets"
+          }
+        ],
+        "default": "regular"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "dialog",
+    "kind": "components",
+    "meaning": "A modal that asks for a decision or a short, focused task",
+    "status": "stable",
+    "props": {
+      "kind": {
+        "options": [
+          {
+            "id": "standard",
+            "meaning": "a task or a choice; closes on Escape, the close button or a press outside"
+          },
+          {
+            "id": "alert",
+            "meaning": "an urgent decision such as a destructive confirmation; role alertdialog, no close button, always centred"
+          }
+        ],
+        "default": "standard"
+      },
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "a confirmation or a single choice"
+          },
+          {
+            "id": "md",
+            "meaning": "the default: a short form"
+          },
+          {
+            "id": "lg",
+            "meaning": "a longer form or a preview"
+          }
+        ],
+        "default": "md"
+      },
+      "compact": {
+        "options": [
+          {
+            "id": "sheet",
+            "meaning": "below 600 px a standard dialog becomes a bottom sheet"
+          }
+        ],
+        "default": "sheet"
+      },
+      "frame": {
+        "options": [
+          {
+            "id": "overlay",
+            "meaning": "in a modal layer over the page, fixed to the viewport"
+          },
+          {
+            "id": "inline",
+            "meaning": "in the page flow with its scrim, for documentation previews"
+          }
+        ],
+        "default": "overlay"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "disclosure",
+    "kind": "components",
+    "meaning": "Shows and hides one section of content under a heading",
+    "status": "stable",
+    "props": {
+      "appearance": {
+        "options": [
+          {
+            "id": "plain",
+            "meaning": "no box: the trigger and panel sit on the surface"
+          },
+          {
+            "id": "contained",
+            "meaning": "a bordered box around the trigger and panel"
+          }
+        ],
+        "default": "plain"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "divider",
+    "kind": "components",
+    "meaning": "Separates groups of content with a hairline",
+    "status": "stable",
+    "props": {
+      "orientation": {
+        "options": [
+          {
+            "id": "horizontal",
+            "meaning": "between stacked groups"
+          },
+          {
+            "id": "vertical",
+            "meaning": "between items in a row: toolbar groups, metadata"
+          }
+        ],
+        "default": "horizontal"
+      },
+      "emphasis": {
+        "options": [
+          {
+            "id": "subtle",
+            "meaning": "the default quiet hairline"
+          },
+          {
+            "id": "default",
+            "meaning": "a visible rule between distinct regions"
+          },
+          {
+            "id": "strong",
+            "meaning": "a heavy rule: totals and section ends"
+          }
+        ],
+        "default": "subtle"
+      },
+      "inset": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "edge to edge"
+          },
+          {
+            "id": "start",
+            "meaning": "starts after the row's leading inset (list rows with icons)"
+          },
+          {
+            "id": "both",
+            "meaning": "inset on both sides"
+          }
+        ],
+        "default": "none"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "drawer",
+    "kind": "components",
+    "meaning": "A modal side panel for filters, settings or details beside the page",
+    "status": "stable",
+    "props": {
+      "side": {
+        "options": [
+          {
+            "id": "end",
+            "meaning": "slides from the end edge (right in left-to-right languages): details and filters"
+          },
+          {
+            "id": "start",
+            "meaning": "slides from the start edge: navigation"
+          }
+        ],
+        "default": "end"
+      },
+      "frame": {
+        "options": [
+          {
+            "id": "overlay",
+            "meaning": "in a modal layer over the page, fixed to the viewport"
+          },
+          {
+            "id": "inline",
+            "meaning": "in the page flow with its scrim, for documentation previews"
+          }
+        ],
+        "default": "overlay"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "drop-zone",
+    "kind": "components",
+    "meaning": "An area to drop files on, with a button that picks the same files from the device",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "empty",
+    "kind": "templates",
+    "meaning": "A page with nothing in it yet: its title, why it is empty and the one action that fills it",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "empty-state",
+    "kind": "components",
+    "meaning": "Explains why a region is empty and offers the action that fills it",
+    "status": "stable",
+    "props": {
+      "art": {
+        "options": [
+          {
+            "id": "illustration",
+            "meaning": "an illustration from the imagery pipeline above the title"
+          }
+        ],
+        "default": "illustration"
+      },
+      "size": {
+        "options": [
+          {
+            "id": "section",
+            "meaning": "inside a card, list or panel"
+          },
+          {
+            "id": "page",
+            "meaning": "the main content of a whole page"
+          }
+        ],
+        "default": "section"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "error",
+    "kind": "templates",
+    "meaning": "A page whose content failed to load, with one recovery action",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "error-state",
+    "kind": "components",
+    "meaning": "Explains why content could not load and offers the action that recovers",
+    "status": "stable",
+    "props": {
+      "art": {
+        "options": [
+          {
+            "id": "illustration",
+            "meaning": "an illustration from the imagery pipeline above the title"
+          }
+        ],
+        "default": "illustration"
+      },
+      "size": {
+        "options": [
+          {
+            "id": "section",
+            "meaning": "a card, list or panel that failed to load"
+          },
+          {
+            "id": "page",
+            "meaning": "a whole page that failed (not found, server error, offline)"
+          }
+        ],
+        "default": "section"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "field",
+    "kind": "components",
+    "meaning": "The shared frame of an input: label, necessity indicator, control box, description and error",
+    "status": "stable",
+    "props": {
+      "appearance": {
+        "options": [
+          {
+            "id": "outlined",
+            "meaning": "a bordered box"
+          }
+        ],
+        "default": "outlined"
+      },
+      "placement": {
+        "options": [
+          {
+            "id": "above",
+            "meaning": "the label sits above the control"
+          }
+        ],
+        "default": "above"
+      },
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "dense toolbars, filter rows and property lists, beside small buttons"
+          },
+          {
+            "id": "md",
+            "meaning": "the default, beside default buttons in a toolbar or form"
+          },
+          {
+            "id": "lg",
+            "meaning": "roomy forms; the only size with a floating label"
+          }
+        ],
+        "default": "md"
+      },
+      "case": {
+        "options": [
+          {
+            "id": "sentence",
+            "meaning": "labels as written"
+          }
+        ],
+        "default": "sentence"
+      },
+      "float": {
+        "options": [
+          {
+            "id": "rest",
+            "meaning": "a floating label resting in an empty, unfocused control (set by the input)"
+          },
+          {
+            "id": "raised",
+            "meaning": "a floating label raised above the value (set by the input)"
+          }
+        ],
+        "default": "rest"
+      },
+      "label-visibility": {
+        "options": [
+          {
+            "id": "shown",
+            "meaning": "the label is drawn"
+          },
+          {
+            "id": "hidden",
+            "meaning": "the label is read by screen readers only, where a heading or the row already names the field (set by the input's labelHidden)"
+          }
+        ],
+        "default": "shown"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "file-card",
+    "kind": "components",
+    "meaning": "A file in a list of attachments or uploads: what it is, how large, and whether it has arrived",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "file-trigger",
+    "kind": "components",
+    "meaning": "Opens the device's file picker or camera from the button it wraps",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "form",
+    "kind": "components",
+    "meaning": "Groups fields and submits them; a failed submit shows a focused error summary linking to each field",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "grid",
+    "kind": "components",
+    "meaning": "Lays children out in equal columns with a token gap",
+    "status": "stable",
+    "props": {
+      "columns": {
+        "options": [
+          {
+            "id": "1",
+            "meaning": "one column"
+          },
+          {
+            "id": "2",
+            "meaning": "two equal columns: a split view or a pair of cards"
+          },
+          {
+            "id": "3",
+            "meaning": "three equal columns: card grids on wide screens"
+          },
+          {
+            "id": "4",
+            "meaning": "four equal columns: KPI rows and product tiles"
+          },
+          {
+            "id": "6",
+            "meaning": "six equal columns: thumbnails and logos"
+          },
+          {
+            "id": "12",
+            "meaning": "the twelve-column page grid"
+          },
+          {
+            "id": "1/2",
+            "meaning": "1 on compact screens, 2 on medium (600 px) up"
+          },
+          {
+            "id": "1/2/3",
+            "meaning": "1 on compact screens, 2 on medium (600 px) up, 3 on expanded (1024 px) up"
+          },
+          {
+            "id": "1/2/4",
+            "meaning": "1 on compact screens, 2 on medium (600 px) up, 4 on expanded (1024 px) up"
+          },
+          {
+            "id": "1/3",
+            "meaning": "1 on compact screens, 3 on medium (600 px) up"
+          },
+          {
+            "id": "1/12",
+            "meaning": "1 on compact screens, 12 on medium (600 px) up"
+          },
+          {
+            "id": "2/4",
+            "meaning": "2 on compact screens, 4 on medium (600 px) up"
+          },
+          {
+            "id": "2/3/6",
+            "meaning": "2 on compact screens, 3 on medium (600 px) up, 6 on expanded (1024 px) up"
+          },
+          {
+            "id": "4/8/12",
+            "meaning": "4 on compact screens, 8 on medium (600 px) up, 12 on expanded (1024 px) up"
+          }
+        ],
+        "default": "1/2/3"
+      },
+      "gap": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "no gap"
+          },
+          {
+            "id": "sm",
+            "meaning": "tight cells: thumbnails and chips"
+          },
+          {
+            "id": "md",
+            "meaning": "the default between cards"
+          },
+          {
+            "id": "lg",
+            "meaning": "roomy cells: feature tiles"
+          },
+          {
+            "id": "gutter",
+            "meaning": "the page gutter, for page-level columns"
+          }
+        ],
+        "default": "md"
+      },
+      "align": {
+        "options": [
+          {
+            "id": "stretch",
+            "meaning": "cells in a row share its height"
+          },
+          {
+            "id": "start",
+            "meaning": "cells keep their own height, top-aligned"
+          },
+          {
+            "id": "center",
+            "meaning": "cells centre in their row"
+          }
+        ],
+        "default": "stretch"
+      }
+    },
+    "accepts": {
+      "children": [
+        "grid-item",
+        "card",
+        "stat",
+        "box",
+        "image"
+      ]
+    }
+  },
+  {
+    "id": "grid-item",
+    "kind": "components",
+    "meaning": "One cell of a twelve-column Grid that spans several columns, and the whole row on compact screens",
+    "status": "stable",
+    "props": {
+      "span": {
+        "options": [
+          {
+            "id": "1",
+            "meaning": "one column from medium (600 px) up"
+          },
+          {
+            "id": "2",
+            "meaning": "2 of 12 columns from medium (600 px) up"
+          },
+          {
+            "id": "3",
+            "meaning": "3 of 12 columns from medium (600 px) up"
+          },
+          {
+            "id": "4",
+            "meaning": "4 of 12 columns from medium (600 px) up"
+          },
+          {
+            "id": "5",
+            "meaning": "5 of 12 columns from medium (600 px) up"
+          },
+          {
+            "id": "6",
+            "meaning": "6 of 12 columns from medium (600 px) up"
+          },
+          {
+            "id": "7",
+            "meaning": "7 of 12 columns from medium (600 px) up"
+          },
+          {
+            "id": "8",
+            "meaning": "8 of 12 columns from medium (600 px) up"
+          },
+          {
+            "id": "9",
+            "meaning": "9 of 12 columns from medium (600 px) up"
+          },
+          {
+            "id": "10",
+            "meaning": "10 of 12 columns from medium (600 px) up"
+          },
+          {
+            "id": "11",
+            "meaning": "11 of 12 columns from medium (600 px) up"
+          },
+          {
+            "id": "12",
+            "meaning": "the whole row from medium (600 px) up"
+          }
+        ],
+        "default": "12"
+      },
+      "span-medium": {
+        "options": [
+          {
+            "id": "1",
+            "meaning": "one column from medium (600 px) to expanded (1024 px)"
+          },
+          {
+            "id": "2",
+            "meaning": "2 of 12 columns from medium (600 px) to expanded (1024 px)"
+          },
+          {
+            "id": "3",
+            "meaning": "3 of 12 columns from medium (600 px) to expanded (1024 px)"
+          },
+          {
+            "id": "4",
+            "meaning": "4 of 12 columns from medium (600 px) to expanded (1024 px)"
+          },
+          {
+            "id": "5",
+            "meaning": "5 of 12 columns from medium (600 px) to expanded (1024 px)"
+          },
+          {
+            "id": "6",
+            "meaning": "6 of 12 columns from medium (600 px) to expanded (1024 px)"
+          },
+          {
+            "id": "7",
+            "meaning": "7 of 12 columns from medium (600 px) to expanded (1024 px)"
+          },
+          {
+            "id": "8",
+            "meaning": "8 of 12 columns from medium (600 px) to expanded (1024 px)"
+          },
+          {
+            "id": "9",
+            "meaning": "9 of 12 columns from medium (600 px) to expanded (1024 px)"
+          },
+          {
+            "id": "10",
+            "meaning": "10 of 12 columns from medium (600 px) to expanded (1024 px)"
+          },
+          {
+            "id": "11",
+            "meaning": "11 of 12 columns from medium (600 px) to expanded (1024 px)"
+          },
+          {
+            "id": "12",
+            "meaning": "the whole row from medium (600 px) to expanded (1024 px)"
+          },
+          {
+            "id": "same",
+            "meaning": "the same columns as span from medium (600 px) up"
+          }
+        ],
+        "default": "same"
+      }
+    },
+    "accepts": {
+      "children": [
+        "card",
+        "stat",
+        "chart",
+        "box",
+        "image",
+        "stack"
+      ]
+    }
+  },
+  {
+    "id": "grid-list",
+    "kind": "components",
+    "meaning": "A list of rows to navigate, select and act on; rows can contain buttons",
+    "status": "stable",
+    "props": {
+      "appearance": {
+        "options": [
+          {
+            "id": "plain",
+            "meaning": "rows on the page surface"
+          }
+        ],
+        "default": "plain"
+      },
+      "avatarShape": {
+        "options": [
+          {
+            "id": "circle",
+            "meaning": "loading rows show a round avatar"
+          }
+        ],
+        "default": "circle"
+      },
+      "leading-column": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "rows draw a leading avatar or icon only where they have one"
+          },
+          {
+            "id": "mark",
+            "meaning": "every row keeps a column for a small mark (an unread dot), shown or not"
+          },
+          {
+            "id": "icon",
+            "meaning": "every row keeps a column for an icon, shown or not"
+          },
+          {
+            "id": "avatar",
+            "meaning": "every row keeps a column for an avatar, shown or not"
+          }
+        ],
+        "default": "none"
+      },
+      "dividers": {
+        "options": [
+          {
+            "id": "inset",
+            "meaning": "a hairline that starts after the leading avatar or icon"
+          }
+        ],
+        "default": "inset"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "heading",
+    "kind": "components",
+    "meaning": "A section heading whose level and visual role are set separately",
+    "status": "stable",
+    "props": {
+      "role": {
+        "options": [
+          {
+            "id": "display.lg",
+            "meaning": "the largest hero heading"
+          },
+          {
+            "id": "display.md",
+            "meaning": "a hero heading"
+          },
+          {
+            "id": "display.sm",
+            "meaning": "a short hero heading"
+          },
+          {
+            "id": "headline.lg",
+            "meaning": "the page title"
+          },
+          {
+            "id": "headline.md",
+            "meaning": "section headings"
+          },
+          {
+            "id": "headline.sm",
+            "meaning": "subsection headings"
+          },
+          {
+            "id": "title.lg",
+            "meaning": "card, dialog and panel headings"
+          },
+          {
+            "id": "title.md",
+            "meaning": "list group headings"
+          },
+          {
+            "id": "title.sm",
+            "meaning": "the smallest heading"
+          }
+        ],
+        "default": "headline.md"
+      },
+      "tone": {
+        "options": [
+          {
+            "id": "primary",
+            "meaning": "the main text colour"
+          },
+          {
+            "id": "secondary",
+            "meaning": "a quieter heading for a supporting group"
+          },
+          {
+            "id": "brand",
+            "meaning": "the primary colour, for marketing headings"
+          }
+        ],
+        "default": "primary"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "icon-button",
+    "kind": "components",
+    "meaning": "Starts an action shown by an icon alone: close, more options, bookmark",
+    "status": "stable",
+    "props": {
+      "emphasis": {
+        "options": [
+          {
+            "id": "standard",
+            "meaning": "an icon on the surface; toolbars, cards and dismiss buttons"
+          },
+          {
+            "id": "filled",
+            "meaning": "the main action when it is an icon: play, send"
+          },
+          {
+            "id": "outlined",
+            "meaning": "a secondary icon action with a visible boundary"
+          }
+        ],
+        "default": "standard"
+      },
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "dense rows and chips"
+          },
+          {
+            "id": "md",
+            "meaning": "the default"
+          },
+          {
+            "id": "lg",
+            "meaning": "media controls and touch-first layouts"
+          }
+        ],
+        "default": "md"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "image",
+    "kind": "components",
+    "meaning": "A picture at a fixed aspect ratio with the system's image corner",
+    "status": "stable",
+    "props": {
+      "ratio": {
+        "options": [
+          {
+            "id": "auto",
+            "meaning": "the picture's own ratio"
+          },
+          {
+            "id": "square",
+            "meaning": "1:1, for thumbnails and logos"
+          },
+          {
+            "id": "landscape",
+            "meaning": "4:3, for product photos"
+          },
+          {
+            "id": "wide",
+            "meaning": "16:9, for course and video thumbnails"
+          },
+          {
+            "id": "portrait",
+            "meaning": "3:4, for people and book covers"
+          }
+        ],
+        "default": "wide"
+      },
+      "sizing": {
+        "options": [
+          {
+            "id": "fill",
+            "meaning": "fills its container's width"
+          },
+          {
+            "id": "intrinsic",
+            "meaning": "keeps the width attribute or the picture's own width"
+          }
+        ],
+        "default": "fill"
+      },
+      "fit": {
+        "options": [
+          {
+            "id": "cover",
+            "meaning": "crops to fill the frame"
+          },
+          {
+            "id": "contain",
+            "meaning": "shows the whole picture inside the frame (logos)"
+          }
+        ],
+        "default": "cover"
+      },
+      "placeholder": {
+        "options": [
+          {
+            "id": "pulse",
+            "meaning": "the pending frame pulses"
+          }
+        ],
+        "default": "pulse"
+      },
+      "corner": {
+        "options": [
+          {
+            "id": "image",
+            "meaning": "the system's image corner"
+          },
+          {
+            "id": "none",
+            "meaning": "square, inside cards whose corner already clips"
+          },
+          {
+            "id": "full",
+            "meaning": "a circle or pill"
+          }
+        ],
+        "default": "image"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "inline-notification",
+    "kind": "components",
+    "meaning": "A status message placed next to the content it is about",
+    "status": "stable",
+    "props": {
+      "tone": {
+        "options": [
+          {
+            "id": "info",
+            "meaning": "neutral information the reader may act on"
+          },
+          {
+            "id": "success",
+            "meaning": "an action finished as intended"
+          },
+          {
+            "id": "warning",
+            "meaning": "something needs attention before it becomes a problem"
+          },
+          {
+            "id": "danger",
+            "meaning": "an error or a blocked action"
+          }
+        ],
+        "default": "info"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "link",
+    "kind": "components",
+    "meaning": "Navigates to another page, section or site; the text says where it goes",
+    "status": "stable",
+    "props": {
+      "decoration": {
+        "options": [
+          {
+            "id": "colored",
+            "meaning": "standalone links are coloured without an underline"
+          }
+        ],
+        "default": "colored"
+      },
+      "context": {
+        "options": [
+          {
+            "id": "standalone",
+            "meaning": "a link on its own line or in a list: View all courses"
+          },
+          {
+            "id": "inline",
+            "meaning": "a link inside running text; always underlined"
+          }
+        ],
+        "default": "standalone"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "list",
+    "kind": "templates",
+    "meaning": "A browsable collection: filters, sort, search, results, selection, loading, empty and error states, pagination",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "list-box",
+    "kind": "components",
+    "meaning": "A list of options to select one or several from, always visible",
+    "status": "stable",
+    "props": {
+      "selection": {
+        "options": [
+          {
+            "id": "fill-and-check",
+            "meaning": "selected options get both"
+          }
+        ],
+        "default": "fill-and-check"
+      },
+      "leading-column": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "options draw a leading icon only where they have one"
+          },
+          {
+            "id": "mark",
+            "meaning": "every option keeps a column for a small mark (a dot), shown or not"
+          },
+          {
+            "id": "icon",
+            "meaning": "every option keeps a column for an icon, shown or not"
+          }
+        ],
+        "default": "none"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "loading-indicator",
+    "kind": "components",
+    "meaning": "Shows that content is loading when the wait has no known length",
+    "status": "stable",
+    "props": {
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "inside a button, a field or a table cell"
+          },
+          {
+            "id": "md",
+            "meaning": "the default, inside a card or panel"
+          },
+          {
+            "id": "lg",
+            "meaning": "a whole page or a large region"
+          }
+        ],
+        "default": "md"
+      },
+      "layout": {
+        "options": [
+          {
+            "id": "inline",
+            "meaning": "the label sits beside the spinner"
+          },
+          {
+            "id": "stacked",
+            "meaning": "the label sits under the spinner, centred"
+          }
+        ],
+        "default": "inline"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "menu",
+    "kind": "components",
+    "meaning": "A list of actions or options in a popover, opened from a button",
+    "status": "stable",
+    "props": {
+      "selection": {
+        "options": [
+          {
+            "id": "fill-and-check",
+            "meaning": "a selected option gets a tinted fill and a check mark"
+          }
+        ],
+        "default": "fill-and-check"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "message",
+    "kind": "components",
+    "meaning": "One message in a thread between people: its author, time, text, attachments and delivery",
+    "status": "stable",
+    "props": {
+      "kind": {
+        "options": [
+          {
+            "id": "message",
+            "meaning": "a message the thread's people see"
+          },
+          {
+            "id": "note",
+            "meaning": "an internal note, seen by the team only"
+          }
+        ],
+        "default": "message"
+      },
+      "status": {
+        "options": [
+          {
+            "id": "sent",
+            "meaning": "delivered"
+          },
+          {
+            "id": "sending",
+            "meaning": "on its way"
+          },
+          {
+            "id": "failed",
+            "meaning": "not sent; the app offers a retry"
+          }
+        ],
+        "default": "sent"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "meter",
+    "kind": "components",
+    "meaning": "Shows a measured amount within a known range: storage used, a quota, a score",
+    "status": "stable",
+    "props": {
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "inside cards and list rows"
+          },
+          {
+            "id": "md",
+            "meaning": "the default"
+          },
+          {
+            "id": "lg",
+            "meaning": "a page-level progress summary"
+          }
+        ],
+        "default": "md"
+      },
+      "tone": {
+        "options": [
+          {
+            "id": "primary",
+            "meaning": "a neutral amount in the brand colour"
+          },
+          {
+            "id": "success",
+            "meaning": "an amount in a good range"
+          },
+          {
+            "id": "warning",
+            "meaning": "an amount nearing its limit"
+          },
+          {
+            "id": "danger",
+            "meaning": "an amount at or over its limit"
+          }
+        ],
+        "default": "primary"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "nav-link",
+    "kind": "components",
+    "meaning": "A link in site or app navigation; marks the current page",
+    "status": "stable",
+    "props": {
+      "indicator": {
+        "options": [
+          {
+            "id": "underline",
+            "meaning": "the current page gets an underline in the primary colour"
+          }
+        ],
+        "default": "underline"
+      },
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "dense toolbars and footers"
+          },
+          {
+            "id": "md",
+            "meaning": "the default, site headers and side navigation"
+          }
+        ],
+        "default": "md"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "navigation",
+    "kind": "compositions",
+    "meaning": "The system's destinations as a bottom bar, rail, sidebar or drawer, marking the current page",
+    "status": "stable",
+    "props": {
+      "container": {
+        "options": [
+          {
+            "id": "bottom-nav",
+            "meaning": "an app-style bar of three to five destinations at the bottom of a phone screen"
+          },
+          {
+            "id": "rail",
+            "meaning": "a narrow column of icons with labels at tablet width"
+          },
+          {
+            "id": "sidebar",
+            "meaning": "a permanent side column with the brand block on wide screens"
+          },
+          {
+            "id": "drawer",
+            "meaning": "the destinations listed inside the header's menu drawer"
+          },
+          {
+            "id": "switcher",
+            "meaning": "the workspace switcher's frame: fills a sidebar's width, shrinks in a header and cuts the name short"
+          }
+        ],
+        "default": "bottom-nav"
+      },
+      "style": {
+        "options": [
+          {
+            "id": "bar",
+            "meaning": "a full-width bar"
+          },
+          {
+            "id": "floating",
+            "meaning": "a floating pill above the page"
+          }
+        ],
+        "default": "bar"
+      },
+      "labels": {
+        "options": [
+          {
+            "id": "always",
+            "meaning": "a label under every icon"
+          },
+          {
+            "id": "selected",
+            "meaning": "a label under the current destination only"
+          }
+        ],
+        "default": "always"
+      },
+      "frame": {
+        "options": [
+          {
+            "id": "fixed",
+            "meaning": "pinned to the viewport (the app shell)"
+          },
+          {
+            "id": "inline",
+            "meaning": "in the page flow (documentation)"
+          }
+        ],
+        "default": "fixed"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "navigation-menu",
+    "kind": "components",
+    "meaning": "The site header's mega menu: disclosure buttons that open panels of grouped links",
+    "status": "beta",
+    "props": {
+      "frame": {
+        "options": [
+          {
+            "id": "overlay",
+            "meaning": "an open panel floats over the page under the header"
+          },
+          {
+            "id": "inline",
+            "meaning": "an open panel pushes the content below it down (stacked mobile navigation, documentation)"
+          }
+        ],
+        "default": "overlay"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "not-found",
+    "kind": "templates",
+    "meaning": "A full 404 page inside the site header and footer, with search or a way home",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "number-field",
+    "kind": "components",
+    "meaning": "Takes a number with steppers: seats, hours per week, a price",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "pagination",
+    "kind": "components",
+    "meaning": "Moves between pages of a long list of results",
+    "status": "stable",
+    "props": {
+      "labels": {
+        "options": [
+          {
+            "id": "visible",
+            "meaning": "Previous and Next show their words beside the arrows"
+          },
+          {
+            "id": "hidden",
+            "meaning": "Previous and Next show arrows only (their names stay for assistive technology)"
+          }
+        ],
+        "default": "visible"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "password-field",
+    "kind": "components",
+    "meaning": "Takes a password, with a button that shows or hides what was typed",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "popover",
+    "kind": "components",
+    "meaning": "A small panel anchored to its trigger with extra detail or a quick setting",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "progress-bar",
+    "kind": "components",
+    "meaning": "Shows how far a task, an upload or a course has progressed",
+    "status": "stable",
+    "props": {
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "inside cards and list rows"
+          },
+          {
+            "id": "md",
+            "meaning": "the default"
+          },
+          {
+            "id": "lg",
+            "meaning": "a page-level progress summary"
+          }
+        ],
+        "default": "md"
+      },
+      "tone": {
+        "options": [
+          {
+            "id": "primary",
+            "meaning": "progress in the brand colour"
+          },
+          {
+            "id": "success",
+            "meaning": "progress toward a goal that is going well"
+          },
+          {
+            "id": "warning",
+            "meaning": "progress that needs attention"
+          },
+          {
+            "id": "danger",
+            "meaning": "progress that is failing or overdue"
+          }
+        ],
+        "default": "primary"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "progress-ring",
+    "kind": "components",
+    "meaning": "Shows progress as a ring, for compact places such as tiles and list rows",
+    "status": "stable",
+    "props": {
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "inline with text; no value inside"
+          },
+          {
+            "id": "md",
+            "meaning": "list rows and tiles"
+          },
+          {
+            "id": "lg",
+            "meaning": "a course or goal summary"
+          }
+        ],
+        "default": "md"
+      },
+      "tone": {
+        "options": [
+          {
+            "id": "primary",
+            "meaning": "progress in the brand colour"
+          },
+          {
+            "id": "success",
+            "meaning": "a goal going well"
+          },
+          {
+            "id": "warning",
+            "meaning": "needs attention"
+          },
+          {
+            "id": "danger",
+            "meaning": "failing or overdue"
+          }
+        ],
+        "default": "primary"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "property-list",
+    "kind": "components",
+    "meaning": "A record's properties in a side panel: one line per property, label then value, edited in place",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "radio-group",
+    "kind": "components",
+    "meaning": "Picks exactly one option from a short visible list: plan, delivery speed, answer",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "rating-input",
+    "kind": "components",
+    "meaning": "A score from one to five chosen with stars, each star named in words",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "search",
+    "kind": "templates",
+    "meaning": "Search: recent and popular searches, results grouped by type, and a no-results state with a recovery action",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "search-field",
+    "kind": "components",
+    "meaning": "Takes a search query: courses, lessons, help articles",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "segmented-control",
+    "kind": "components",
+    "meaning": "Two to five options of which exactly one is chosen, shown side by side: a view switch",
+    "status": "stable",
+    "props": {
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "dense toolbars, beside small buttons and fields"
+          },
+          {
+            "id": "md",
+            "meaning": "the default, beside default buttons and fields"
+          },
+          {
+            "id": "lg",
+            "meaning": "beside large buttons and fields"
+          }
+        ],
+        "default": "md"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "select",
+    "kind": "components",
+    "meaning": "Picks one option from a list in a popover: country, course language, sort order",
+    "status": "stable",
+    "props": {
+      "selection": {
+        "options": [
+          {
+            "id": "fill-and-check",
+            "meaning": "the selected option takes the fill and shows the check mark"
+          }
+        ],
+        "default": "fill-and-check"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "server-error",
+    "kind": "templates",
+    "meaning": "A full 500 page inside the site header and footer, with an error reference and one recovery action",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "settings",
+    "kind": "templates",
+    "meaning": "Sections of settings with side navigation, plus the engine's appearance, motion, sound, language and delete-account rows",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "sheet",
+    "kind": "components",
+    "meaning": "A modal bottom panel for a short set of options or a quick task",
+    "status": "stable",
+    "props": {
+      "frame": {
+        "options": [
+          {
+            "id": "overlay",
+            "meaning": "in a modal layer over the page, fixed to the viewport"
+          },
+          {
+            "id": "inline",
+            "meaning": "in the page flow with its scrim, for documentation previews"
+          }
+        ],
+        "default": "overlay"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "site-footer",
+    "kind": "compositions",
+    "meaning": "The site footer: brand block, link columns, social and app links, newsletter and the legal line",
+    "status": "stable",
+    "props": {
+      "variant": {
+        "options": [
+          {
+            "id": "columns",
+            "meaning": "brand block and link columns"
+          },
+          {
+            "id": "mega",
+            "meaning": "a lead row with newsletter and app badges, then up to six columns"
+          },
+          {
+            "id": "centered",
+            "meaning": "the logo, one centred row of links, social links and the legal line"
+          },
+          {
+            "id": "minimal",
+            "meaning": "one legal line"
+          }
+        ],
+        "default": "columns"
+      },
+      "surface": {
+        "options": [
+          {
+            "id": "base",
+            "meaning": "the page surface"
+          },
+          {
+            "id": "sunken",
+            "meaning": "the sunken surface"
+          },
+          {
+            "id": "inverse",
+            "meaning": "the inverse surface"
+          },
+          {
+            "id": "brand",
+            "meaning": "the brand band"
+          }
+        ],
+        "default": "base"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "site-header",
+    "kind": "compositions",
+    "meaning": "The site header: logo, primary navigation, search, utilities and account, with engine-owned compact and scroll behaviour",
+    "status": "stable",
+    "props": {
+      "variant": {
+        "options": [
+          {
+            "id": "standard",
+            "meaning": "logo start, primary navigation, utility and account at the end"
+          },
+          {
+            "id": "centered-logo",
+            "meaning": "navigation and utilities split around a centred logo"
+          },
+          {
+            "id": "stacked",
+            "meaning": "a thin meta bar above the main bar"
+          },
+          {
+            "id": "mega",
+            "meaning": "primary navigation opens full-width panels of link groups"
+          },
+          {
+            "id": "search-first",
+            "meaning": "the search field takes the centre"
+          },
+          {
+            "id": "minimal",
+            "meaning": "logo and one exit action only (auth, checkout)"
+          },
+          {
+            "id": "app-bar",
+            "meaning": "back, page title and page actions (signed-in apps)"
+          },
+          {
+            "id": "immersive",
+            "meaning": "transparent over a hero with a scrim, solid after scrolling"
+          },
+          {
+            "id": "contextual",
+            "meaning": "a selection count and bulk actions while selecting"
+          }
+        ],
+        "default": "standard"
+      },
+      "scroll": {
+        "options": [
+          {
+            "id": "static",
+            "meaning": "scrolls away with the page"
+          },
+          {
+            "id": "sticky",
+            "meaning": "stays at the top"
+          },
+          {
+            "id": "hide-on-scroll-down",
+            "meaning": "hides while scrolling down; returns on scroll up and on focus"
+          },
+          {
+            "id": "elevate-on-scroll",
+            "meaning": "stays and gains a shadow once the page scrolls"
+          },
+          {
+            "id": "condense",
+            "meaning": "stays and shrinks to a compact height"
+          }
+        ],
+        "default": "sticky"
+      },
+      "surface": {
+        "options": [
+          {
+            "id": "base",
+            "meaning": "the page surface"
+          },
+          {
+            "id": "raised",
+            "meaning": "the raised surface"
+          },
+          {
+            "id": "brand",
+            "meaning": "the brand band"
+          },
+          {
+            "id": "inverse",
+            "meaning": "the inverse surface"
+          },
+          {
+            "id": "frosted",
+            "meaning": "a translucent blurred surface (solid where transparency is reduced)"
+          }
+        ],
+        "default": "base"
+      },
+      "phase": {
+        "options": [
+          {
+            "id": "rest",
+            "meaning": "at the top of the page"
+          },
+          {
+            "id": "scrolled",
+            "meaning": "the page has scrolled"
+          },
+          {
+            "id": "hidden",
+            "meaning": "hidden while scrolling down"
+          }
+        ],
+        "default": "rest"
+      },
+      "mode": {
+        "options": [
+          {
+            "id": "page",
+            "meaning": "on a page"
+          },
+          {
+            "id": "inline",
+            "meaning": "in the page flow (documentation)"
+          }
+        ],
+        "default": "page"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "skeleton",
+    "kind": "components",
+    "meaning": "A placeholder in the shape of content that is still loading",
+    "status": "stable",
+    "props": {
+      "shape": {
+        "options": [
+          {
+            "id": "text",
+            "meaning": "lines of text in a type role; the last of several lines is shorter"
+          },
+          {
+            "id": "block",
+            "meaning": "media at 16:9"
+          },
+          {
+            "id": "circle",
+            "meaning": "an avatar"
+          },
+          {
+            "id": "button",
+            "meaning": "a button"
+          },
+          {
+            "id": "fill",
+            "meaning": "fills the box its parent sizes: an image frame, an avatar, a chart's plot area"
+          }
+        ],
+        "default": "text"
+      },
+      "animation": {
+        "options": [
+          {
+            "id": "pulse",
+            "meaning": "a slow pulse"
+          }
+        ],
+        "default": "pulse"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "slider",
+    "kind": "components",
+    "meaning": "Picks a value or a range from a continuous scale: price range, playback speed, daily goal",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "split-button",
+    "kind": "components",
+    "meaning": "A main action beside a menu of related actions",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "split-view",
+    "kind": "components",
+    "meaning": "A list beside the detail of the item chosen in it; one pane at a time on phones",
+    "status": "stable",
+    "props": {
+      "showing": {
+        "options": [
+          {
+            "id": "list",
+            "meaning": "nothing is open: the list fills a phone screen"
+          },
+          {
+            "id": "detail",
+            "meaning": "an item is open: its detail fills a phone screen, with Back"
+          }
+        ],
+        "default": "list"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "stack",
+    "kind": "components",
+    "meaning": "Lays children out in a row or a column with a token gap",
+    "status": "stable",
+    "props": {
+      "direction": {
+        "options": [
+          {
+            "id": "column",
+            "meaning": "children stack top to bottom"
+          },
+          {
+            "id": "row",
+            "meaning": "children sit side by side in reading order"
+          }
+        ],
+        "default": "column"
+      },
+      "gap": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "no gap; children touch"
+          },
+          {
+            "id": "xs",
+            "meaning": "the tightest gap, for an icon and its label"
+          },
+          {
+            "id": "sm",
+            "meaning": "related items: a label and its value"
+          },
+          {
+            "id": "md",
+            "meaning": "the default between items of one group"
+          },
+          {
+            "id": "lg",
+            "meaning": "between groups inside a section"
+          },
+          {
+            "id": "xl",
+            "meaning": "between sections of a page"
+          }
+        ],
+        "default": "md"
+      },
+      "align": {
+        "options": [
+          {
+            "id": "stretch",
+            "meaning": "children fill the cross axis"
+          },
+          {
+            "id": "start",
+            "meaning": "children align to the start of the cross axis"
+          },
+          {
+            "id": "center",
+            "meaning": "children centre on the cross axis"
+          },
+          {
+            "id": "end",
+            "meaning": "children align to the end of the cross axis"
+          },
+          {
+            "id": "baseline",
+            "meaning": "children share a text baseline (rows of mixed type sizes)"
+          }
+        ],
+        "default": "stretch"
+      },
+      "justify": {
+        "options": [
+          {
+            "id": "start",
+            "meaning": "children pack at the start"
+          },
+          {
+            "id": "center",
+            "meaning": "children pack in the centre"
+          },
+          {
+            "id": "end",
+            "meaning": "children pack at the end"
+          },
+          {
+            "id": "between",
+            "meaning": "the first and last children sit at the edges, the rest spread between"
+          }
+        ],
+        "default": "start"
+      },
+      "wrap": {
+        "options": [
+          {
+            "id": "nowrap",
+            "meaning": "children stay on one line"
+          },
+          {
+            "id": "wrap",
+            "meaning": "children wrap onto new lines when they run out of room"
+          }
+        ],
+        "default": "nowrap"
+      }
+    },
+    "accepts": {
+      "children": [
+        "heading",
+        "text",
+        "stat",
+        "badge",
+        "button",
+        "link",
+        "image",
+        "divider",
+        "card",
+        "box",
+        "grid",
+        "stack"
+      ]
+    }
+  },
+  {
+    "id": "stat",
+    "kind": "components",
+    "meaning": "A key figure with its label and its change since the last period",
+    "status": "stable",
+    "props": {
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "dense dashboards and table summaries"
+          },
+          {
+            "id": "md",
+            "meaning": "the default KPI tile"
+          },
+          {
+            "id": "lg",
+            "meaning": "a hero figure"
+          }
+        ],
+        "default": "md"
+      },
+      "trend": {
+        "options": [
+          {
+            "id": "positive",
+            "meaning": "the change is good (set from the delta's sentiment)"
+          },
+          {
+            "id": "negative",
+            "meaning": "the change is bad (set from the delta's sentiment)"
+          },
+          {
+            "id": "neutral",
+            "meaning": "no change, or a change with no judgement"
+          }
+        ],
+        "default": "neutral"
+      },
+      "align": {
+        "options": [
+          {
+            "id": "start",
+            "meaning": "aligned to the reading start"
+          },
+          {
+            "id": "center",
+            "meaning": "centred, for a single hero figure"
+          }
+        ],
+        "default": "start"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "stepper",
+    "kind": "components",
+    "meaning": "Shows the steps of a flow and which are done, current and still to come",
+    "status": "stable",
+    "props": {
+      "orientation": {
+        "options": [
+          {
+            "id": "horizontal",
+            "meaning": "steps in a row, labels below (checkout, wide screens)"
+          },
+          {
+            "id": "vertical",
+            "meaning": "steps in a column, labels beside (narrow screens, long descriptions)"
+          }
+        ],
+        "default": "horizontal"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "surface",
+    "kind": "components",
+    "meaning": "A region in another colour context: inverse, brand, sunken or the default",
+    "status": "stable",
+    "props": {
+      "surface": {
+        "options": [
+          {
+            "id": "default",
+            "meaning": "the page surface (resets a nested region)"
+          },
+          {
+            "id": "sunken",
+            "meaning": "a recessed well: code samples, filters, sidebars"
+          },
+          {
+            "id": "inverse",
+            "meaning": "the opposite mode: a dark band in a light page"
+          },
+          {
+            "id": "brand",
+            "meaning": "the primary colour as a surface: hero and promo bands"
+          }
+        ],
+        "default": "sunken"
+      },
+      "padding": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "no padding"
+          },
+          {
+            "id": "sm",
+            "meaning": "tight"
+          },
+          {
+            "id": "md",
+            "meaning": "the default panel padding"
+          },
+          {
+            "id": "lg",
+            "meaning": "roomy panels"
+          },
+          {
+            "id": "section",
+            "meaning": "a full-width page band"
+          }
+        ],
+        "default": "md"
+      },
+      "corner": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "square: full-bleed bands"
+          },
+          {
+            "id": "card",
+            "meaning": "the card corner"
+          },
+          {
+            "id": "dialog",
+            "meaning": "the larger dialog corner, for feature panels"
+          }
+        ],
+        "default": "card"
+      }
+    },
+    "accepts": {
+      "children": [
+        "heading",
+        "text",
+        "stat",
+        "badge",
+        "button",
+        "link",
+        "image",
+        "divider",
+        "card",
+        "box",
+        "grid",
+        "stack"
+      ]
+    }
+  },
+  {
+    "id": "switch",
+    "kind": "components",
+    "meaning": "Turns a setting on or off immediately: autoplay, dark captions, notifications",
+    "status": "stable",
+    "props": {
+      "layout": {
+        "options": [
+          {
+            "id": "leading",
+            "meaning": "the switch before its label, inline"
+          },
+          {
+            "id": "trailing",
+            "meaning": "the label first and the switch at the row's end: settings lists"
+          }
+        ],
+        "default": "leading"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "table",
+    "kind": "components",
+    "meaning": "Rows of records in columns, with sorting, row selection and a sticky header",
+    "status": "stable",
+    "props": {
+      "density": {
+        "options": [
+          {
+            "id": "comfortable",
+            "meaning": "rows at the large control height"
+          }
+        ],
+        "default": "comfortable"
+      },
+      "overflow": {
+        "options": [
+          {
+            "id": "scroll",
+            "meaning": "the table scrolls sideways inside its box on narrow screens; the header sticks inside the box"
+          },
+          {
+            "id": "visible",
+            "meaning": "the table never scrolls on its own; the header sticks to the page"
+          }
+        ],
+        "default": "scroll"
+      },
+      "responsive": {
+        "options": [
+          {
+            "id": "cards",
+            "meaning": "each row becomes a stacked card below 600 px"
+          }
+        ],
+        "default": "cards"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "tabs",
+    "kind": "components",
+    "meaning": "Switches between views of the same content without leaving the page",
+    "status": "stable",
+    "props": {
+      "style": {
+        "options": [
+          {
+            "id": "underline",
+            "meaning": "an underline under the selected tab, on a full-width line"
+          }
+        ],
+        "default": "underline"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "tag",
+    "kind": "components",
+    "meaning": "A group of compact tags for filters, chosen values and topics; tags can be selected or removed",
+    "status": "stable",
+    "props": {
+      "appearance": {
+        "options": [
+          {
+            "id": "tonal",
+            "meaning": "tags on a tinted container"
+          }
+        ],
+        "default": "tonal"
+      },
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "dense filters and table cells"
+          },
+          {
+            "id": "md",
+            "meaning": "the default"
+          }
+        ],
+        "default": "md"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "tag-field",
+    "kind": "components",
+    "meaning": "Tags people type themselves, added with Enter and removed one by one",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "text",
+    "kind": "components",
+    "meaning": "Running text in one of the system's type roles and text tones",
+    "status": "stable",
+    "props": {
+      "role": {
+        "options": [
+          {
+            "id": "display.lg",
+            "meaning": "the largest hero line"
+          },
+          {
+            "id": "display.md",
+            "meaning": "a hero line"
+          },
+          {
+            "id": "display.sm",
+            "meaning": "a short hero line or a big number"
+          },
+          {
+            "id": "headline.lg",
+            "meaning": "page titles"
+          },
+          {
+            "id": "headline.md",
+            "meaning": "section titles"
+          },
+          {
+            "id": "headline.sm",
+            "meaning": "subsection titles"
+          },
+          {
+            "id": "title.lg",
+            "meaning": "card and dialog titles"
+          },
+          {
+            "id": "title.md",
+            "meaning": "list and panel titles"
+          },
+          {
+            "id": "title.sm",
+            "meaning": "small titles and emphasised labels"
+          },
+          {
+            "id": "body.lg",
+            "meaning": "lead paragraphs"
+          },
+          {
+            "id": "body.md",
+            "meaning": "the default running text"
+          },
+          {
+            "id": "body.sm",
+            "meaning": "secondary running text and dense tables"
+          },
+          {
+            "id": "label.lg",
+            "meaning": "control labels"
+          },
+          {
+            "id": "label.md",
+            "meaning": "small control labels and metadata"
+          },
+          {
+            "id": "label.sm",
+            "meaning": "the smallest labels: badges and counters"
+          },
+          {
+            "id": "caption",
+            "meaning": "captions and footnotes"
+          },
+          {
+            "id": "overline",
+            "meaning": "an eyebrow above a title"
+          },
+          {
+            "id": "code",
+            "meaning": "inline code and identifiers"
+          }
+        ],
+        "default": "body.md"
+      },
+      "tone": {
+        "options": [
+          {
+            "id": "primary",
+            "meaning": "the main text colour"
+          },
+          {
+            "id": "secondary",
+            "meaning": "supporting text: descriptions and metadata"
+          },
+          {
+            "id": "brand",
+            "meaning": "text in the primary colour, for emphasis"
+          },
+          {
+            "id": "link",
+            "meaning": "the link colour, for text that sits beside a link and must match it"
+          },
+          {
+            "id": "danger",
+            "meaning": "errors and destructive outcomes"
+          },
+          {
+            "id": "success",
+            "meaning": "confirmations and positive outcomes"
+          },
+          {
+            "id": "warning",
+            "meaning": "cautions"
+          },
+          {
+            "id": "info",
+            "meaning": "neutral notices"
+          },
+          {
+            "id": "inherit",
+            "meaning": "the parent's colour"
+          }
+        ],
+        "default": "primary"
+      },
+      "truncate": {
+        "options": [
+          {
+            "id": "none",
+            "meaning": "text wraps"
+          },
+          {
+            "id": "line",
+            "meaning": "text stays on one line and ends in an ellipsis; string children become its tooltip"
+          }
+        ],
+        "default": "none"
+      },
+      "align": {
+        "options": [
+          {
+            "id": "start",
+            "meaning": "aligned to the reading start"
+          },
+          {
+            "id": "center",
+            "meaning": "centred"
+          },
+          {
+            "id": "end",
+            "meaning": "aligned to the reading end"
+          }
+        ],
+        "default": "start"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "text-area",
+    "kind": "components",
+    "meaning": "Collects a longer free-text value: a review, a question for the instructor, a cover note",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "text-field",
+    "kind": "components",
+    "meaning": "Collects a short free-text value: a name, an email address, a coupon code",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "timeline",
+    "kind": "components",
+    "meaning": "Lists events in time order with a marker and a connecting line",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "toast",
+    "kind": "components",
+    "meaning": "A brief message about an action just taken, with at most one action such as Undo",
+    "status": "beta",
+    "props": {
+      "tone": {
+        "options": [
+          {
+            "id": "neutral",
+            "meaning": "a plain confirmation: Saved to your list"
+          },
+          {
+            "id": "info",
+            "meaning": "neutral news about the action"
+          },
+          {
+            "id": "success",
+            "meaning": "the action finished: Enrolled in Data Analysis"
+          },
+          {
+            "id": "warning",
+            "meaning": "the action finished with a caveat"
+          },
+          {
+            "id": "danger",
+            "meaning": "the action failed: Couldn't save your notes"
+          }
+        ],
+        "default": "neutral"
+      },
+      "style": {
+        "options": [
+          {
+            "id": "inverse",
+            "meaning": "the inverse surface, high contrast against the page"
+          }
+        ],
+        "default": "inverse"
+      },
+      "placement": {
+        "options": [
+          {
+            "id": "bottom-center",
+            "meaning": "bottom centre of the viewport"
+          }
+        ],
+        "default": "bottom-center"
+      },
+      "frame": {
+        "options": [
+          {
+            "id": "fixed",
+            "meaning": "fixed to the viewport at the placement (the toast region)"
+          },
+          {
+            "id": "inline",
+            "meaning": "in the page flow, for documentation previews"
+          }
+        ],
+        "default": "fixed"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "toggle-button",
+    "kind": "components",
+    "meaning": "Turns one option on or off and shows which it is: Follow, Save for later, Bold",
+    "status": "stable",
+    "props": {
+      "selection": {
+        "options": [
+          {
+            "id": "fill-and-check",
+            "meaning": "selected toggles take the fill and show the check mark"
+          }
+        ],
+        "default": "fill-and-check"
+      },
+      "size": {
+        "options": [
+          {
+            "id": "sm",
+            "meaning": "toolbars and filter rows"
+          },
+          {
+            "id": "md",
+            "meaning": "the default"
+          },
+          {
+            "id": "lg",
+            "meaning": "beside large buttons and fields"
+          }
+        ],
+        "default": "md"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "toolbar",
+    "kind": "components",
+    "meaning": "The controls for one thing (an editor, a selection), reached with one Tab and arrow keys",
+    "status": "stable",
+    "props": {
+      "orientation": {
+        "options": [
+          {
+            "id": "horizontal",
+            "meaning": "controls in a row (arrow left and right)"
+          },
+          {
+            "id": "vertical",
+            "meaning": "controls in a column (arrow up and down)"
+          }
+        ],
+        "default": "horizontal"
+      }
+    },
+    "accepts": {}
+  },
+  {
+    "id": "tooltip",
+    "kind": "components",
+    "meaning": "A short hint about a control, shown on hover and keyboard focus",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  },
+  {
+    "id": "tree",
+    "kind": "components",
+    "meaning": "Nested items people expand and collapse: folders, an outline, categories",
+    "status": "stable",
+    "props": {},
+    "accepts": {}
+  }
+]

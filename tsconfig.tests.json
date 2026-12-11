@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "outDir": ".tsbuild/tests",
+    "tsBuildInfoFile": ".tsbuild/tests.tsbuildinfo",
+    "types": ["node", "vite/client"]
+  },
+  "references": [{ "path": "./tsconfig.ds.json" }],
+  "include": [
+    "src",
+    "src/**/*.json",
+    "seed",
+    "tests",
+    "vitest.config.ts",
+    "vitest.http.config.ts",
+    "playwright.config.ts"
+  ]
+}

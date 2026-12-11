@@ -1,0 +1,16 @@
+{
+  "target": "react",
+  "autoCodeSplitting": true,
+  "routesDirectory": "./src/routes",
+  "generatedRouteTree": "./src/routeTree.gen.ts",
+  "quoteStyle": "double",
+  "semicolons": true,
+  "virtualRouteConfig": {
+    "type": "root",
+    "file": "__root.tsx",
+    "children": [
+      { "type": "physical", "directory": ".", "pathPrefix": "" },
+      { "type": "physical", "directory": "../custom/routes", "pathPrefix": "" }
+    ]
+  }
+}

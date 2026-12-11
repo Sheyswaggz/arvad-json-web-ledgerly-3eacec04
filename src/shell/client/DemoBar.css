@@ -1,0 +1,6 @@
+/* The demo bar. Tokens only. */
+
+/* The unread count's room while nothing is unread: laid out, never seen or announced. */
+.shell-demo-mail-count-held {
+  visibility: hidden;
+}

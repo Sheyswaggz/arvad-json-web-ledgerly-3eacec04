@@ -1,0 +1,217 @@
+.kit-activity-feed {
+  --kit-activity-feed-mark: var(--ds-size-avatar-md);
+  --kit-activity-feed-row-gap: var(--ds-space-stack-lg);
+  --kit-activity-feed-first-line: var(--ds-space-ref-2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-stack-lg);
+  min-inline-size: 0;
+}
+
+.kit-activity-feed[data-density="compact"] {
+  --kit-activity-feed-mark: var(--ds-size-avatar-sm);
+  --kit-activity-feed-row-gap: var(--ds-space-stack-md);
+  --kit-activity-feed-first-line: var(--ds-space-ref-1);
+  gap: var(--ds-space-stack-md);
+}
+
+.kit-activity-feed-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-stack-sm);
+}
+
+.kit-activity-feed-heading {
+  margin: 0;
+  font-family: var(--ds-type-label-md-family);
+  font-size: var(--ds-type-label-md-size);
+  line-height: var(--ds-type-label-md-line);
+  font-weight: var(--ds-type-label-md-weight);
+  letter-spacing: var(--ds-type-label-md-tracking);
+  color: var(--ds-color-text-secondary);
+}
+
+.kit-activity-feed-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.kit-activity-feed-entry {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--kit-activity-feed-mark) minmax(0, 1fr);
+  column-gap: var(--ds-space-inline-md);
+  align-items: start;
+  padding-block-end: var(--kit-activity-feed-row-gap);
+}
+
+.kit-activity-feed-entry:last-child {
+  padding-block-end: 0;
+}
+
+/* The timeline rule joins one entry's mark to the next within a day. */
+.kit-activity-feed[data-density="comfortable"] .kit-activity-feed-entry:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: calc((var(--kit-activity-feed-mark) - var(--ds-size-border-thick)) / 2);
+  inset-block-start: calc(var(--kit-activity-feed-mark) + var(--ds-space-ref-2));
+  inset-block-end: var(--ds-space-ref-2);
+  inline-size: var(--ds-size-border-thick);
+  border-radius: var(--ds-corner-full);
+  background-color: var(--ds-color-border-subtle);
+}
+
+.kit-activity-feed-mark {
+  display: inline-flex;
+  inline-size: var(--kit-activity-feed-mark);
+  block-size: var(--kit-activity-feed-mark);
+}
+
+.kit-activity-feed-system {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 100%;
+  block-size: 100%;
+  border-radius: var(--ds-corner-full);
+  --ds-icon-size: var(--ds-size-icon-sm);
+}
+
+.kit-activity-feed[data-density="compact"] .kit-activity-feed-system {
+  --ds-icon-size: var(--ds-size-icon-xs);
+}
+
+.kit-activity-feed-system[data-tone="neutral"] {
+  background-color: var(--ds-color-neutral-container);
+  color: var(--ds-color-neutral-on-container);
+}
+
+.kit-activity-feed-system[data-tone="primary"] {
+  background-color: var(--ds-color-primary-container);
+  color: var(--ds-color-primary-on-container);
+}
+
+.kit-activity-feed-system[data-tone="info"] {
+  background-color: var(--ds-color-info-container);
+  color: var(--ds-color-info-on-container);
+}
+
+.kit-activity-feed-system[data-tone="success"] {
+  background-color: var(--ds-color-success-container);
+  color: var(--ds-color-success-on-container);
+}
+
+.kit-activity-feed-system[data-tone="warning"] {
+  background-color: var(--ds-color-warning-container);
+  color: var(--ds-color-warning-on-container);
+}
+
+.kit-activity-feed-system[data-tone="danger"] {
+  background-color: var(--ds-color-danger-container);
+  color: var(--ds-color-danger-on-container);
+}
+
+.kit-activity-feed-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-stack-xs);
+  min-inline-size: 0;
+  padding-block-start: var(--kit-activity-feed-first-line);
+}
+
+.kit-activity-feed-sentence {
+  margin: 0;
+  color: var(--ds-color-text-primary);
+  overflow-wrap: anywhere;
+}
+
+.kit-activity-feed-actor,
+.kit-activity-feed-record {
+  font-weight: var(--ds-type-label-md-weight);
+}
+
+.kit-activity-feed-when {
+  white-space: nowrap;
+}
+
+.kit-activity-feed-separator {
+  color: var(--ds-color-text-tertiary);
+}
+
+/* A compact feed sits in a narrow card, where an inline time would wrap onto a line of its own after its separator. */
+.kit-activity-feed[data-density="compact"] .kit-activity-feed-when {
+  display: block;
+}
+
+.kit-activity-feed[data-density="compact"] .kit-activity-feed-separator {
+  display: none;
+}
+
+.kit-activity-feed-time {
+  font-family: var(--ds-type-caption-family);
+  font-size: var(--ds-type-caption-size);
+  letter-spacing: var(--ds-type-caption-tracking);
+  color: var(--ds-color-text-secondary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  border-radius: var(--ds-corner-indicator);
+}
+
+.kit-activity-feed-changes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-space-stack-xs);
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.kit-activity-feed-change {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ds-space-inline-xs);
+  font-family: var(--ds-type-body-sm-family);
+  font-size: var(--ds-type-body-sm-size);
+  line-height: var(--ds-type-body-sm-line);
+  color: var(--ds-color-text-secondary);
+}
+
+.kit-activity-feed-from,
+.kit-activity-feed-to {
+  padding-inline: var(--ds-space-inline-xs);
+  border-radius: var(--ds-corner-chip);
+  background-color: var(--ds-color-surface-container-low);
+  overflow-wrap: anywhere;
+}
+
+.kit-activity-feed-to {
+  color: var(--ds-color-text-primary);
+  font-weight: var(--ds-type-label-md-weight);
+}
+
+.kit-activity-feed-arrow {
+  display: inline-flex;
+  color: var(--ds-color-text-tertiary);
+  --ds-icon-size: var(--ds-size-icon-xs);
+}
+
+.kit-activity-feed-detail {
+  overflow-wrap: anywhere;
+}
+
+.kit-activity-feed-footer {
+  display: flex;
+  padding-block-start: var(--ds-space-stack-xs);
+}
+
+.kit-activity-feed-entry > .ds-skeleton.kit-activity-feed-mark {
+  border-radius: var(--ds-corner-full);
+}
+
+.kit-activity-feed-entry > .ds-skeleton.kit-activity-feed-body {
+  padding-block-start: var(--kit-activity-feed-first-line);
+}

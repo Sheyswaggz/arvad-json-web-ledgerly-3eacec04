@@ -1,0 +1,29 @@
+{
+  "name": "Ledgerly",
+  "short_name": "ledgerly",
+  "id": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#f7fbfa",
+  "background_color": "#f7fbfa",
+  "icons": [
+    {
+      "src": "/brand/icon-192.ba760041d4f5.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/icon-512.19b59bcfcd06.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/icon-maskable-512.4e3b672b6651.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

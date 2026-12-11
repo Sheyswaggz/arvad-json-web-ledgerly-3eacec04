@@ -1,0 +1,5 @@
+src/routeTree.gen.ts
+packages/ds/
+migrations/
+test-results/
+playwright-report/

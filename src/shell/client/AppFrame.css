@@ -1,0 +1,52 @@
+/* The frame. Tokens only. */
+
+/*
+ * The header sticks over the page, so it needs its own surface: the design system draws its base surface only when
+ * the root carries data-surface, which it leaves off for base. Without one, the demo bar and the page show through.
+ */
+.ds-app-shell .ds-site-header:not([data-surface]) {
+  background-color: var(--ds-color-surface-base);
+}
+
+/*
+ * The top bar draws its links past the fifth through display: contents items, so without this they shrink with the
+ * row (a label broken letter by letter) instead of moving into its More menu.
+ */
+.ds-app-shell .ds-site-header-nav-list .ds-nav-link {
+  flex: none;
+}
+
+/* The owner's pages above the page where the navigation container lists owners only (the top or bottom bar). */
+.shell-owner-pages {
+  overflow-x: auto;
+  border-block-end: var(--ds-size-border-thin) solid var(--ds-color-border-subtle);
+}
+
+.shell-owner-pages ul {
+  display: flex;
+  gap: var(--ds-space-inline-md);
+  margin: 0;
+  padding: var(--ds-space-inset-xs) 0;
+  list-style: none;
+  white-space: nowrap;
+}
+
+/*
+ * The frame bars (a player) close the page: on a short page they sit at the foot of the main area rather than
+ * straight after the content, and on a long one they stick to the bottom of the viewport.
+ */
+.ds-app-shell .ds-app-shell-main:has(> .shell-frame-bars) {
+  display: flex;
+  flex-direction: column;
+}
+
+.ds-app-shell .ds-app-shell-main:has(> .shell-frame-bars) > * {
+  flex: none;
+}
+
+.shell-frame-bars {
+  position: sticky;
+  inset-block-end: 0;
+  z-index: var(--ds-z-sticky);
+  margin-block-start: auto;
+}

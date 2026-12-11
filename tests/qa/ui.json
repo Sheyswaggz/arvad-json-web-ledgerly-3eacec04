@@ -1,0 +1,163 @@
+{
+  "routes": [
+    {
+      "id": "shell.dashboard",
+      "path": "/dashboard"
+    },
+    {
+      "id": "shell.demoMail",
+      "path": "/demo-mail"
+    },
+    {
+      "id": "shell.inbox",
+      "path": "/inbox"
+    },
+    {
+      "id": "invoices.list",
+      "path": "/invoices",
+      "permission": "accounting.read"
+    },
+    {
+      "id": "invoices.aging",
+      "path": "/invoices/aging",
+      "permission": "accounting.read"
+    },
+    {
+      "id": "invoices.clients",
+      "path": "/invoices/clients",
+      "permission": "accounting.read"
+    },
+    {
+      "id": "invoices.client",
+      "path": "/invoices/clients/accounting-customer-0001",
+      "permission": "accounting.read"
+    },
+    {
+      "id": "invoices.estimates",
+      "path": "/invoices/estimates",
+      "permission": "accounting.read"
+    },
+    {
+      "id": "invoices.estimate",
+      "path": "/invoices/estimates/invoices-estimate-0001",
+      "permission": "accounting.read"
+    },
+    {
+      "id": "invoices.invoice",
+      "path": "/invoices/invoices-invoice-0001",
+      "permission": "accounting.read"
+    },
+    {
+      "id": "invoices.items",
+      "path": "/invoices/items",
+      "permission": "accounting.read"
+    },
+    {
+      "id": "invoices.journal",
+      "path": "/invoices/journal",
+      "permission": "accounting.read"
+    },
+    {
+      "id": "invoices.payments",
+      "path": "/invoices/payments",
+      "permission": "accounting.read"
+    },
+    {
+      "id": "invoices.taxes",
+      "path": "/invoices/taxes",
+      "permission": "accounting.read"
+    },
+    {
+      "id": "reports.list",
+      "path": "/reports",
+      "permission": "reports.read"
+    },
+    {
+      "id": "reports.new",
+      "path": "/reports/new",
+      "permission": "reports.read"
+    },
+    {
+      "id": "reports.report",
+      "path": "/reports/reports-report-0001",
+      "permission": "reports.read"
+    },
+    {
+      "id": "reports.edit",
+      "path": "/reports/reports-report-0001/edit",
+      "permission": "reports.read"
+    },
+    {
+      "id": "reports.schedules",
+      "path": "/reports/schedules",
+      "permission": "reports.read"
+    },
+    {
+      "id": "shell.settings",
+      "path": "/settings"
+    }
+  ],
+  "signedOut": ["/sign-in", "/reset-password"],
+  "demoOnly": ["/demo-mail"],
+  "grants": {
+    "owner": [
+      "shell.settings.workspace",
+      "invoices.write",
+      "invoices.collect",
+      "invoices.manage",
+      "accounting.read",
+      "accounting.manage",
+      "reports.read",
+      "reports.write",
+      "reports.export",
+      "reports.schedule"
+    ]
+  },
+  "rawValues": [
+    "accepted",
+    "active",
+    "all",
+    "amount",
+    "bar",
+    "card",
+    "cash",
+    "check",
+    "converted",
+    "d1to30",
+    "d31to60",
+    "d61to90",
+    "d90plus",
+    "daily",
+    "day",
+    "declined",
+    "discounts",
+    "draft",
+    "each",
+    "hour",
+    "item",
+    "last30",
+    "last365",
+    "last7",
+    "last90",
+    "line",
+    "month",
+    "monthly",
+    "natural",
+    "none",
+    "other",
+    "overdue",
+    "paid",
+    "partial",
+    "paused",
+    "percent",
+    "project",
+    "quarter",
+    "receivables",
+    "revenue",
+    "sent",
+    "table",
+    "week",
+    "weekly",
+    "year"
+  ]
+}

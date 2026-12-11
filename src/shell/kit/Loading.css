@@ -1,0 +1,19 @@
+/* Loading states. Tokens only. */
+
+/* While a page's content is still unknown the frame's footer stays hidden: drawn under a short skeleton it would
+   jump away when the data lands, and drawn far below a tall one it would jump up. It shows again with the content.
+   A kit demo's own loading example does not count. */
+.ds-app-shell:has(main .ds-skeleton:not([data-demo] *)) .ds-site-footer {
+  visibility: hidden;
+}
+
+/* The trend line's place under a stat: the sparkline is drawn at the small control height. */
+.shell-sparkline-skeleton.ds-skeleton .ds-skeleton-line {
+  block-size: var(--ds-size-control-sm);
+}
+
+/* A full-width action's place: an auth card's one button. */
+.shell-skeleton-action.ds-skeleton {
+  inline-size: 100%;
+  block-size: var(--ds-size-control-lg);
+}

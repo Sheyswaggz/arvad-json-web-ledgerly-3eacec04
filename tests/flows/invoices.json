@@ -1,0 +1,22 @@
+{
+  "module": "invoices",
+  "list": {
+    "route": "invoices.list",
+    "path": "/invoices",
+    "pattern": "^/invoices/?$"
+  },
+  "detail": {
+    "route": "invoices.invoice",
+    "path": "/invoices/$invoiceId",
+    "pattern": "^/invoices/(?<invoiceId>[^/]+)/?$"
+  },
+  "create": {
+    "route": "invoices.list",
+    "path": "/invoices",
+    "pattern": "^/invoices/?$",
+    "action": "invoices.new.label"
+  },
+  "edit": null,
+  "change": "invoices.lines.add",
+  "unresolved": []
+}
